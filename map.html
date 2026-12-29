@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Baguio Interactive Map</title>
+  <link rel="stylesheet" href="map.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<h1>5 Famous Places in Baguio City</h1>
+<p>A tourist guide Map</p>
+
+<button class="place-button" data-place="burnham">Burnham Park</button>
+<button class="place-button" data-place="session">Session Road</button>
+<button class="place-button" data-place="cathedral">Baguio Cathedral</button>
+<button class="place-button" data-place="ili">Ili-Likha Artists Village</button>
+<button class="place-button" data-place="sm">SM City Baguio</button>
+
+<main class="map-layout">
+  <aside class="place-details">
+    <img id="placeImage" src="baguio.jpg" alt="Baguio City">
+    <h2 id="placeName">Choose your next destination!</h2>
+    <p id="description">Click the button of your desired location and learn more about it.</p>
+  </aside>
+
+  <div id="map"></div>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
